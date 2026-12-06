@@ -7,6 +7,10 @@ public with sharing class LabProbe {
         return address('Bye', name);
     }
 
+    public static String welcome(String name) {
+        return address('Welcome', name);
+    }
+
     private static String address(String salutation, String name) {
         String addressee = String.isBlank(name) ? 'lab' : name.trim();
         String message = salutation + ', ' + addressee;

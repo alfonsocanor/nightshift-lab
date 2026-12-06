@@ -29,4 +29,9 @@ private class LabProbeTest {
     static void trimsTheNameItSaysByeTo() {
         Assert.areEqual('Bye, Nightshift', LabProbe.farewell('  Nightshift  '));
     }
+
+    @IsTest
+    static void welcomesByName() {
+        Assert.areEqual('Welcome, Nightshift', LabProbe.welcome('Nightshift'));
+    }
 }
